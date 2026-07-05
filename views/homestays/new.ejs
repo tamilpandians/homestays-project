@@ -1,0 +1,37 @@
+<% layout('layouts/boilerplate') -%>
+<div class="card mx-auto" style="max-width:600px;" >
+    <form action="/homestays" method="post" novalidate class="needs-validation" enctype="multipart/form-data">
+        <div class="my-3 mx-4">
+        <label for="title" class="form-label">Title of the Homestay:</label>
+        <input type="text" class="form-control" placeholder="Enter the title" id="title" name="title" required>
+        <div class="valid-feedback">Looks Good</div>
+        </div>
+        <div class="my-3 mx-4">
+        <label for="location" class="form-label">Location of the Homestay:</label>
+        <input type="text" class="form-control" placeholder="Enter the location" id="location" name="location" required>
+        <div class="valid-feedback">Looks Good</div>
+        </div>
+        
+        <div class="my-3 mx-4">
+            <label for="price" class="form-label">Price of the Homestay / Day:</label>
+            <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1">₹</span>
+                <input type="text" class="form-control" placeholder="Price/Day" aria-label="price" aria-describedby="basic-addon1" id="price" name="price" required>
+                <div class="valid-feedback">Looks Good</div>
+            </div>
+            
+        </div>
+        <div class="mx-4 my-3">
+            <label for="description" class="form-label">Description of the Homestay:</label>
+            <textarea class="form-control" id="description" name="description" required></textarea>
+            <div class="valid-feedback">Looks Good</div>
+        </div>
+        <div class="my-3 mx-4">
+        <label for="image" class="form-label">Image:</label>
+        <input type="file" class="form-control" placeholder="image" id="image" name="image" multiple required accept="image/*">
+        <div class="valid-feedback">Looks Good</div>
+        </div>
+        <button class="btn btn-primary d-block my-3 mx-auto">Submit</button>
+    </form>
+
+</div>

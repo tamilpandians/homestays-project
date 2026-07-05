@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homestays</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/css/home.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+
+        <header>
+            <div class="d-flex justify-content-between align-items-center">
+                <h3 class="mb-0">Homestays</h3>
+
+                <nav>
+                    <a class="nav-link active" href="/">Home</a>
+                    <a class="nav-link" href="/homestays">Homestays</a>
+
+                    <% if(!currentUser) { %>
+                        <a class="nav-link" href="/users/login">Login</a>
+                        <a class="nav-link" href="/users/register">Register</a>
+                    <% } else { %>
+                        <a class="nav-link" href="/users/logout">Logout</a>
+                    <% } %>
+                </nav>
+            </div>
+        </header>
+
+        <main class="hero">
+            <div class="hero-content">
+
+                <h1>Find Your Perfect Stay</h1>
+
+                <p>
+                    Discover beautiful homestays, hidden retreats,
+                    and unforgettable experiences across India.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="/homestays" class="btn btn-primary btn-lg">
+                        Explore Homestays
+                    </a>
+
+                    <% if(!currentUser) { %>
+                        <a href="/users/register" class="btn btn-outline-light btn-lg">
+                            Get Started
+                        </a>
+                    <% } %>
+                </div>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; Homestays 2026.</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+
+</body>
+</html>

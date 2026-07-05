@@ -1,0 +1,52 @@
+<% layout('layouts/boilerplate') -%>
+<div class="card mx-auto" style="max-width:600px;" >
+    <form action="/homestays/<%=homestay._id%>?_method=PUT" method="post" novalidate class="needs-validation" enctype="multipart/form-data">
+        <div class="my-3 mx-4">
+        <label for="title" class="form-label">Title of the Homestay:</label>
+        <input type="text" class="form-control" placeholder="Enter the title" id="title" name="title" value="<%=homestay.title%>" required>
+        <div class="valid-feedback">Looks Good</div>
+        </div>
+        <div class="my-3 mx-4">
+        <label for="location" class="form-label">Location of the Homestay:</label>
+        <input type="text" class="form-control" placeholder="Enter the location" id="location" name="location" value="<%=homestay.location%>" required>
+        <div class="valid-feedback">Looks Good</div>
+        </div>
+        <div class="my-3 mx-4">
+        <label for="image" class="form-label">Images:</label>
+        <input type="file" class="form-control" placeholder="Upload Images" id="image" name="image"  multiple accept="image/*">
+        <div class="valid-feedback">Looks Good</div>
+        </div>
+        <div class="my-3 mx-4">
+            <label for="price" class="form-label">Price of the Homestay / Day:</label>
+            <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1">₹</span>
+                <input type="text" class="form-control" placeholder="Price/Day" aria-label="price" aria-describedby="basic-addon1" id="price" name="price" value="<%=homestay.price%>" required>
+                <div class="valid-feedback">Looks good</div>
+            </div>
+            
+        </div>
+        <div class="mx-4 my-3">
+            <label for="description" class="form-label">Description of the Homestay:</label>
+            <textarea class="form-control" id="description" name="description" required><%=homestay.description%></textarea>
+            <div class="valid-feedback">Looks good</div>
+        </div>
+        <div class="mb-3 d-flex flex-wrap gap-3 mx-4">
+            <% homestay.images.forEach((img, i) => { %>
+                <div class="text-center">
+                    <img src="<%= img.thumbnail %>" class="img-thumbnail mb-2">
+                    <div>
+                        <input type="checkbox" id="image<%= i %>" name="deleteImages[]" value="<%= img.filename %>">
+                        <label for="image<%= i %>">Delete?</label>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+
+        <div class="d-flex my-3 align-items-center justify-content-center" style="gap: 20px;" >
+        <a class="btn btn-secondary " href="/homestays/<%=homestay._id%>">Go Back</a>
+        <button class="btn btn-success ">Save</button>
+        </div>
+    </form>
+    
+
+</div>

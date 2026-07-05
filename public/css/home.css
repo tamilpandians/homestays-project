@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.35)
+        ),
+        url("https://images.unsplash.com/photo-1511215579272-6192432f83bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Navbar */
+
+header{
+    padding:1.5rem 5rem;
+}
+
+nav{
+    display:flex;
+    justify-content:flex-end;
+    gap:2rem;
+}
+
+.nav-link{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    transform:translateY(-2px);
+    color:#ffd166;
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:2rem;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:700;
+    margin-bottom:1rem;
+}
+
+.hero p{
+    font-size:1.25rem;
+    line-height:1.8;
+    margin-bottom:2rem;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.btn-primary{
+    background:#ff6b35;
+    border:none;
+    padding:0.9rem 2rem;
+}
+
+.btn-primary:hover{
+    background:#e85d2d;
+}
+
+footer{
+    text-align:center;
+    padding:1.5rem;
+    color:rgba(255,255,255,0.8);
+}
